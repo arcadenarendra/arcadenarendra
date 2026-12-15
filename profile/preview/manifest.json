@@ -3,14 +3,7 @@
     "id": "header",
     "w": 1280,
     "h": 420,
-    "alt": "Narendra Prajapati — Ahmedabad, India; BCA IV; Open to Internships",
-    "url": null
-  },
-  {
-    "id": "about",
-    "w": 1280,
-    "h": 642,
-    "alt": "Illustrative learning milestones",
+    "alt": "Narendra Prajapati — Ahmedabad, India; Currently pursuing BCA at St. Xavier's College; Open to Internships",
     "url": null
   },
   {
@@ -24,21 +17,21 @@
     "id": "dev-stack",
     "w": 1280,
     "h": 1092,
-    "alt": "DEVELOPMENT STACK: JavaScript, TypeScript, Python, C, C++, Java, Node.js, Express.js, MongoDB, MySQL, PostgreSQL, Redis, HTML5, CSS3, React, Git",
+    "alt": "DEVELOPMENT STACK: JavaScript, TypeScript, Python, C, C++, Java, Node.js, Express.js, MongoDB, MySQL, PostgreSQL, Redis, HTML5, CSS3, Git, GitHub",
     "url": null
   },
   {
     "id": "dev-stack-2",
     "w": 1280,
     "h": 649,
-    "alt": "DEVELOPMENT STACK: GitHub, Visual Studio Code, Postman, Docker, GitHub Actions, REST APIs, JSON Web Tokens (JWT), Role-Based Access Control (RBAC), Retrieval-Augmented Generation (RAG), pgvector, Gemini API, BullMQ, Supabase, Docker Compose, Mongoose, Zod",
+    "alt": "DEVELOPMENT STACK: Visual Studio Code, Postman, Docker, GitHub Actions, REST APIs, JSON Web Tokens (JWT), Role-Based Access Control (RBAC), Retrieval-Augmented Generation (RAG), pgvector, Gemini API, BullMQ, Supabase, Docker Compose, Mongoose, Zod, Vitest",
     "url": null
   },
   {
     "id": "dev-stack-3",
     "w": 1280,
     "h": 308,
-    "alt": "DEVELOPMENT STACK: Vitest, Supertest, Render",
+    "alt": "DEVELOPMENT STACK: Supertest, Render",
     "url": null
   },
   {
@@ -92,8 +85,8 @@
   },
   {
     "id": "project-3",
-    "w": 630,
-    "h": 423,
+    "w": 1280,
+    "h": 290,
     "alt": "KARM | Smart India Hackathon: Collaborative hackathon platform for department-based industrial approvals, protected documents and authority review.",
     "url": "https://github.com/arcadenarendra/sih26130-karm-streamlining-industrial-approvals"
   },

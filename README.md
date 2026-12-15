@@ -3,16 +3,12 @@
 # Narendra Prajapati
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="Narendra Prajapati — Ahmedabad, India; BCA IV; Open to Internships" src="profile/cards/header-light.svg" width="100%"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img alt="Illustrative learning milestones" src="profile/cards/about-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="Narendra Prajapati — Ahmedabad, India; Currently pursuing BCA at St. Xavier&apos;s College; Open to Internships" src="profile/cards/header-light.svg" width="100%"></picture>
 </p>
 
 ## About me
 
-Bachelor of Computer Applications (BCA), Semester IV · Open to Internships
+Bachelor of Computer Applications (BCA) · Open to Internships
 
 I am a BCA student currently developing practical skills in cybersecurity, security operations and defensive security through hands-on labs and independent learning.
 
@@ -29,15 +25,15 @@ Currently seeking opportunities to gain real-world experience through cybersecur
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dev-stack-dark.svg"><img alt="DEVELOPMENT STACK: JavaScript, TypeScript, Python, C, C++, Java, Node.js, Express.js, MongoDB, MySQL, PostgreSQL, Redis, HTML5, CSS3, React, Git" src="profile/cards/dev-stack-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dev-stack-dark.svg"><img alt="DEVELOPMENT STACK: JavaScript, TypeScript, Python, C, C++, Java, Node.js, Express.js, MongoDB, MySQL, PostgreSQL, Redis, HTML5, CSS3, Git, GitHub" src="profile/cards/dev-stack-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dev-stack-2-dark.svg"><img alt="DEVELOPMENT STACK: GitHub, Visual Studio Code, Postman, Docker, GitHub Actions, REST APIs, JSON Web Tokens (JWT), Role-Based Access Control (RBAC), Retrieval-Augmented Generation (RAG), pgvector, Gemini API, BullMQ, Supabase, Docker Compose, Mongoose, Zod" src="profile/cards/dev-stack-2-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dev-stack-2-dark.svg"><img alt="DEVELOPMENT STACK: Visual Studio Code, Postman, Docker, GitHub Actions, REST APIs, JSON Web Tokens (JWT), Role-Based Access Control (RBAC), Retrieval-Augmented Generation (RAG), pgvector, Gemini API, BullMQ, Supabase, Docker Compose, Mongoose, Zod, Vitest" src="profile/cards/dev-stack-2-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dev-stack-3-dark.svg"><img alt="DEVELOPMENT STACK: Vitest, Supertest, Render" src="profile/cards/dev-stack-3-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/dev-stack-3-dark.svg"><img alt="DEVELOPMENT STACK: Supertest, Render" src="profile/cards/dev-stack-3-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">

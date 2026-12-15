@@ -3,7 +3,7 @@
   "username": "arcadenarendra",
   "displayName": "NARENDRA",
   "location": "Ahmedabad, India",
-  "education": "Bachelor of Computer Applications (BCA), Semester IV",
+  "education": "Bachelor of Computer Applications (BCA)",
   "status": "Open to Internships",
   "interests": [
     "Defensive Security",
@@ -22,32 +22,6 @@
     "I also have a foundation in backend development gained through personal projects and Smart India Hackathon participation, including experience with REST APIs, authentication, databases and access-control mechanisms.",
     "I am always open to learning from others and improving myself through practical experience and feedback.",
     "Currently seeking opportunities to gain real-world experience through cybersecurity and SOC internships."
-  ],
-  "milestones": [
-    [
-      "CURRENT",
-      "feat(portfolio): build a practical cybersecurity and SOC portfolio"
-    ],
-    [
-      "LEARNING",
-      "learn(security): strengthen networking, authentication and log analysis fundamentals"
-    ],
-    [
-      "14 DEC 2026",
-      "lab(windows): investigate failed SSH logins and correlate authentication events"
-    ],
-    [
-      "RECENT",
-      "feat(docqa): implement role-based document access and policy Q&A"
-    ],
-    [
-      "EARLIER",
-      "build(sih): contribute to secure government approval workflows"
-    ],
-    [
-      "EARLIER",
-      "init(development): explore programming, databases and backend engineering"
-    ]
   ],
   "stack": {
     "Security and systems": [
@@ -78,8 +52,7 @@
     ],
     "Frontend": [
       "HTML5",
-      "CSS3",
-      "React"
+      "CSS3"
     ],
     "Development tools": [
       "Git",
@@ -127,29 +100,33 @@
   },
   "themes": {
     "light": {
-      "bg": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A",
+      "bg": "#FFFFFF",
+      "surface": "#F6F8FA",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "muted": "#656D76",
+      "accent": "#0969DA",
       "levels": [
-        "#F1E2DD",
-        "#F7C6BF",
-        "#F08A80",
-        "#E1141A",
-        "#9A0B10"
+        "#EBEDF0",
+        "#9BE9A8",
+        "#40C463",
+        "#30A14E",
+        "#216E39"
       ]
     },
     "dark": {
-      "bg": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "muted": "#A98F8B",
+      "bg": "#0D1117",
+      "surface": "#161B22",
+      "border": "#30363D",
+      "text": "#E6EDF3",
+      "muted": "#8B949E",
+      "accent": "#2F81F7",
       "levels": [
-        "#24100F",
-        "#5A0D12",
-        "#9A1218",
-        "#E1141A",
-        "#FF5A5E"
+        "#161B22",
+        "#0E4429",
+        "#006D32",
+        "#26A641",
+        "#39D353"
       ]
     }
   },
@@ -238,5 +215,5 @@
       "status": "Collaborative hackathon project; not sole authorship."
     }
   ],
-  "educationShort": "BCA IV"
+  "educationShort": "Currently pursuing BCA at St. Xavier's College"
 }

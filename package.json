@@ -12,11 +12,10 @@
     "validate": "node profile/validate.mjs",
     "preview": "node profile/preview.mjs",
     "build": "npm run fetch && npm run render && npm run validate",
-    "setup:enhanced": "npm install --save-exact sharp@0.34.3 simple-icons@15.5.0 subset-font@2.4.0 && node profile/setup.mjs"
+    "setup:enhanced": "npm install --save-exact sharp@0.34.3 simple-icons@15.5.0 && node profile/setup.mjs"
   },
   "dependencies": {
     "sharp": "0.34.3",
-    "simple-icons": "15.5.0",
-    "subset-font": "2.4.0"
+    "simple-icons": "15.5.0"
   }
 }

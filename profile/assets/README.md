@@ -1,6 +1,6 @@
 # Optional local assets
 
-The base renderer uses an initials avatar and system monospace fallback. Run `npm run setup:enhanced` from the repository root while online to install the requested libraries and attempt to retrieve the actual GitHub avatar and JetBrains Mono from their original sources. You may also supply your real `avatar.png` here. Keep the font license alongside any locally obtained font. No font files are distributed in this initial archive.
+The renderer uses a consistent system UI sans-serif font and an initials avatar by default. Run `npm run setup:enhanced` from the repository root while online to install the image-processing and brand-icon libraries and retrieve the GitHub avatar. You may also supply your own `avatar.png` here. No font files are needed.
 
 ## Local brand icons
 
