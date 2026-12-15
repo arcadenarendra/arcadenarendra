@@ -1,0 +1,128 @@
+[
+  {
+    "id": "header",
+    "w": 1280,
+    "h": 420,
+    "alt": "Narendra Prajapati — Ahmedabad, India; BCA IV; Open to Internships",
+    "url": null
+  },
+  {
+    "id": "about",
+    "w": 1280,
+    "h": 642,
+    "alt": "Illustrative learning milestones",
+    "url": null
+  },
+  {
+    "id": "security-stack",
+    "w": 1280,
+    "h": 308,
+    "alt": "SECURITY TOOLKIT: Windows, Ubuntu Linux, PowerShell, Windows Event Viewer, Oracle VirtualBox, OpenSSH",
+    "url": null
+  },
+  {
+    "id": "dev-stack",
+    "w": 1280,
+    "h": 1092,
+    "alt": "DEVELOPMENT STACK: JavaScript, TypeScript, Python, C, C++, Java, Node.js, Express.js, MongoDB, MySQL, PostgreSQL, Redis, HTML5, CSS3, React, Git",
+    "url": null
+  },
+  {
+    "id": "dev-stack-2",
+    "w": 1280,
+    "h": 649,
+    "alt": "DEVELOPMENT STACK: GitHub, Visual Studio Code, Postman, Docker, GitHub Actions, REST APIs, JSON Web Tokens (JWT), Role-Based Access Control (RBAC), Retrieval-Augmented Generation (RAG), pgvector, Gemini API, BullMQ, Supabase, Docker Compose, Mongoose, Zod",
+    "url": null
+  },
+  {
+    "id": "dev-stack-3",
+    "w": 1280,
+    "h": 308,
+    "alt": "DEVELOPMENT STACK: Vitest, Supertest, Render",
+    "url": null
+  },
+  {
+    "id": "learning",
+    "w": 1280,
+    "h": 376,
+    "alt": "Learning focus: Security Operations Center fundamentals, Windows Security Event Logs, Authentication and access control, TCP/IP networking, Network security, Security event correlation, Failed login detection, Incident investigation fundamentals, SIEM fundamentals",
+    "url": null
+  },
+  {
+    "id": "stats",
+    "w": 630,
+    "h": 464,
+    "alt": "GitHub activity metrics",
+    "url": null
+  },
+  {
+    "id": "languages",
+    "w": 630,
+    "h": 464,
+    "alt": "Public repository language distribution",
+    "url": null
+  },
+  {
+    "id": "streak",
+    "w": 1280,
+    "h": 492,
+    "alt": "Contribution history and streaks",
+    "url": null
+  },
+  {
+    "id": "projects-heading",
+    "w": 1280,
+    "h": 115,
+    "alt": "Featured projects",
+    "url": null
+  },
+  {
+    "id": "project-1",
+    "w": 630,
+    "h": 423,
+    "alt": "Windows Failed Login Detection & Analysis: SOC lab investigating failed and successful SSH authentication in an isolated Ubuntu and Windows environment.",
+    "url": "https://github.com/arcadenarendra/windows-failed-login-detection"
+  },
+  {
+    "id": "project-2",
+    "w": 630,
+    "h": 423,
+    "alt": "DocQA API: Company-policy Q&A with admin-controlled PDF publishing, employee access, semantic retrieval and source-supported responses.",
+    "url": "https://github.com/arcadenarendra/docQA-api"
+  },
+  {
+    "id": "project-3",
+    "w": 630,
+    "h": 423,
+    "alt": "KARM | Smart India Hackathon: Collaborative hackathon platform for department-based industrial approvals, protected documents and authority review.",
+    "url": "https://github.com/arcadenarendra/sih26130-karm-streamlining-industrial-approvals"
+  },
+  {
+    "id": "link-1",
+    "w": 300,
+    "h": 100,
+    "alt": "GitHub",
+    "url": "https://github.com/arcadenarendra"
+  },
+  {
+    "id": "link-2",
+    "w": 300,
+    "h": 100,
+    "alt": "LeetCode",
+    "url": "https://leetcode.com/u/narendra_get/"
+  },
+  {
+    "id": "link-3",
+    "w": 300,
+    "h": 100,
+    "alt": "Email",
+    "url": "mailto:arcadenarendra@gmail.com"
+  },
+  {
+    "id": "footer",
+    "w": 1280,
+    "h": 150,
+    "alt": "Decorative terminal footer: always learning, always building",
+    "url": null
+  }
+]

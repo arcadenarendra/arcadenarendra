@@ -1,0 +1,242 @@
+{
+  "name": "Narendra Prajapati",
+  "username": "arcadenarendra",
+  "displayName": "NARENDRA",
+  "location": "Ahmedabad, India",
+  "education": "Bachelor of Computer Applications (BCA), Semester IV",
+  "status": "Open to Internships",
+  "interests": [
+    "Defensive Security",
+    "Security Operations",
+    "Network Security",
+    "Threat Detection",
+    "Log Analysis",
+    "Backend Development",
+    "API Development",
+    "Database Management",
+    "Automation"
+  ],
+  "bio": [
+    "I am a BCA student currently developing practical skills in cybersecurity, security operations and defensive security through hands-on labs and independent learning.",
+    "My current focus is understanding network security, investigating security events, analyzing Windows authentication logs and building a practical SOC portfolio.",
+    "I also have a foundation in backend development gained through personal projects and Smart India Hackathon participation, including experience with REST APIs, authentication, databases and access-control mechanisms.",
+    "I am always open to learning from others and improving myself through practical experience and feedback.",
+    "Currently seeking opportunities to gain real-world experience through cybersecurity and SOC internships."
+  ],
+  "milestones": [
+    [
+      "CURRENT",
+      "feat(portfolio): build a practical cybersecurity and SOC portfolio"
+    ],
+    [
+      "LEARNING",
+      "learn(security): strengthen networking, authentication and log analysis fundamentals"
+    ],
+    [
+      "14 DEC 2026",
+      "lab(windows): investigate failed SSH logins and correlate authentication events"
+    ],
+    [
+      "RECENT",
+      "feat(docqa): implement role-based document access and policy Q&A"
+    ],
+    [
+      "EARLIER",
+      "build(sih): contribute to secure government approval workflows"
+    ],
+    [
+      "EARLIER",
+      "init(development): explore programming, databases and backend engineering"
+    ]
+  ],
+  "stack": {
+    "Security and systems": [
+      "Windows",
+      "Ubuntu Linux",
+      "PowerShell",
+      "Windows Event Viewer",
+      "Oracle VirtualBox",
+      "OpenSSH"
+    ],
+    "Programming": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "C",
+      "C++",
+      "Java"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js"
+    ],
+    "Databases": [
+      "MongoDB",
+      "MySQL",
+      "PostgreSQL",
+      "Redis"
+    ],
+    "Frontend": [
+      "HTML5",
+      "CSS3",
+      "React"
+    ],
+    "Development tools": [
+      "Git",
+      "GitHub",
+      "Visual Studio Code",
+      "Postman",
+      "Docker",
+      "GitHub Actions"
+    ],
+    "Project technologies": [
+      "REST APIs",
+      "JSON Web Tokens (JWT)",
+      "Role-Based Access Control (RBAC)",
+      "Retrieval-Augmented Generation (RAG)",
+      "pgvector",
+      "Gemini API",
+      "BullMQ",
+      "Supabase",
+      "Docker Compose",
+      "Mongoose",
+      "Zod",
+      "Vitest",
+      "Supertest",
+      "Render"
+    ]
+  },
+  "learning": [
+    "Security Operations Center fundamentals",
+    "Windows Security Event Logs",
+    "Authentication and access control",
+    "TCP/IP networking",
+    "Network security",
+    "Security event correlation",
+    "Failed login detection",
+    "Incident investigation fundamentals",
+    "SIEM fundamentals"
+  ],
+  "links": {
+    "GitHub": "https://github.com/arcadenarendra",
+    "LeetCode": "https://leetcode.com/u/narendra_get/",
+    "Email": "mailto:arcadenarendra@gmail.com",
+    "LinkedIn": null,
+    "Instagram": null,
+    "Portfolio": null
+  },
+  "themes": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "levels": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "levels": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  },
+  "accentOverride": null,
+  "animation": {
+    "seconds": 12,
+    "enabled": true
+  },
+  "display": {
+    "showMetrics": true,
+    "showLearning": true
+  },
+  "footer": {
+    "command": "$ git push origin main",
+    "result": "Everything up-to-date.",
+    "tagline": "Always learning, always building."
+  },
+  "projects": [
+    {
+      "name": "Windows Failed Login Detection & Analysis",
+      "repo": "windows-failed-login-detection",
+      "url": "https://github.com/arcadenarendra/windows-failed-login-detection",
+      "description": "SOC lab investigating failed and successful SSH authentication in an isolated Ubuntu and Windows environment.",
+      "language": "Security Lab / Documentation",
+      "tags": [
+        "SOC LAB",
+        "LOG ANALYSIS",
+        "THREAT DETECTION"
+      ],
+      "technologies": [
+        "Event ID 4625",
+        "Event ID 4624",
+        "Authentication event correlation",
+        "Windows Event Viewer",
+        "Ubuntu",
+        "OpenSSH",
+        "VirtualBox",
+        "PowerShell"
+      ],
+      "icon": "shield",
+      "status": "Completed initial lab investigation; no confirmed compromise or automated brute-force alert claimed."
+    },
+    {
+      "name": "DocQA API",
+      "repo": "docQA-api",
+      "url": "https://github.com/arcadenarendra/docQA-api",
+      "description": "Company-policy Q&A with admin-controlled PDF publishing, employee access, semantic retrieval and source-supported responses.",
+      "language": "JavaScript",
+      "tags": [
+        "RAG",
+        "RBAC",
+        "BACKEND API"
+      ],
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "pgvector",
+        "Redis",
+        "Gemini API",
+        "BullMQ",
+        "JWT",
+        "Docker"
+      ],
+      "icon": "document",
+      "status": "Authentication, role-based access and controlled document access."
+    },
+    {
+      "name": "KARM | Smart India Hackathon",
+      "repo": "sih26130-karm-streamlining-industrial-approvals",
+      "url": "https://github.com/arcadenarendra/sih26130-karm-streamlining-industrial-approvals",
+      "description": "Collaborative hackathon platform for department-based industrial approvals, protected documents and authority review.",
+      "language": "TypeScript",
+      "tags": [
+        "SIH",
+        "SECURE WORKFLOWS",
+        "ACCESS CONTROL"
+      ],
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose"
+      ],
+      "icon": "building",
+      "status": "Collaborative hackathon project; not sole authorship."
+    }
+  ],
+  "educationShort": "BCA IV"
+}
