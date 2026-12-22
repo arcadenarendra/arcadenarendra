@@ -17,11 +17,8 @@
     "Automation"
   ],
   "bio": [
-    "I am a BCA student currently developing practical skills in cybersecurity, security operations and defensive security through hands-on labs and independent learning.",
-    "My current focus is understanding network security, investigating security events, analyzing Windows authentication logs and building a practical SOC portfolio.",
-    "I also have a foundation in backend development gained through personal projects and Smart India Hackathon participation, including experience with REST APIs, authentication, databases and access-control mechanisms.",
-    "I am always open to learning from others and improving myself through practical experience and feedback.",
-    "Currently seeking opportunities to gain real-world experience through cybersecurity and SOC internships."
+    "I'm a BCA student at St. Xavier's College, Ahmedabad, focused on cybersecurity and security operations (SOC). I'm developing practical skills through Windows log investigations, authentication analysis and defensive security labs.",
+    "My backend development experience complements my security interests through REST APIs, authentication and role-based access control. I'm currently seeking SOC or cybersecurity internship opportunities."
   ],
   "stack": {
     "Security and systems": [
@@ -31,70 +28,19 @@
       "Windows Event Viewer",
       "Oracle VirtualBox",
       "OpenSSH"
-    ],
-    "Programming": [
-      "JavaScript",
-      "TypeScript",
-      "Python",
-      "C",
-      "C++",
-      "Java"
-    ],
-    "Backend": [
-      "Node.js",
-      "Express.js"
-    ],
-    "Databases": [
-      "MongoDB",
-      "MySQL",
-      "PostgreSQL",
-      "Redis"
-    ],
-    "Frontend": [
-      "HTML5",
-      "CSS3"
-    ],
-    "Development tools": [
-      "Git",
-      "GitHub",
-      "Visual Studio Code",
-      "Postman",
-      "Docker",
-      "GitHub Actions"
-    ],
-    "Project technologies": [
-      "REST APIs",
-      "JSON Web Tokens (JWT)",
-      "Role-Based Access Control (RBAC)",
-      "Retrieval-Augmented Generation (RAG)",
-      "pgvector",
-      "Gemini API",
-      "BullMQ",
-      "Supabase",
-      "Docker Compose",
-      "Mongoose",
-      "Zod",
-      "Vitest",
-      "Supertest",
-      "Render"
     ]
   },
   "learning": [
-    "Security Operations Center fundamentals",
-    "Windows Security Event Logs",
-    "Authentication and access control",
-    "TCP/IP networking",
+    "SIEM fundamentals",
+    "Alert triage",
     "Network security",
-    "Security event correlation",
-    "Failed login detection",
-    "Incident investigation fundamentals",
-    "SIEM fundamentals"
+    "Incident investigation"
   ],
   "links": {
-    "GitHub": "https://github.com/arcadenarendra",
-    "LeetCode": "https://leetcode.com/u/narendra_get/",
+    "LinkedIn": "https://www.linkedin.com/in/get-narendra/",
     "Email": "mailto:arcadenarendra@gmail.com",
-    "LinkedIn": null,
+    "GitHub": null,
+    "LeetCode": null,
     "Instagram": null,
     "Portfolio": null
   },
@@ -137,7 +83,7 @@
   },
   "display": {
     "showMetrics": true,
-    "showLearning": true
+    "showLearning": false
   },
   "footer": {
     "command": "$ git push origin main",
@@ -167,7 +113,7 @@
         "PowerShell"
       ],
       "icon": "shield",
-      "status": "Completed initial lab investigation; no confirmed compromise or automated brute-force alert claimed."
+      "status": "Reviewed 11 failed logons and correlated a successful SSH login. Two failures were confirmed for the test account; the three-failure threshold was not established."
     },
     {
       "name": "DocQA API",
@@ -192,7 +138,7 @@
         "Docker"
       ],
       "icon": "document",
-      "status": "Authentication, role-based access and controlled document access."
+      "status": "Implemented admin-only policy uploads and role-based employee access to published documents."
     },
     {
       "name": "KARM | Smart India Hackathon",
@@ -212,8 +158,17 @@
         "Mongoose"
       ],
       "icon": "building",
-      "status": "Collaborative hackathon project; not sole authorship."
+      "status": "Team project: contributed to backend development; the team implemented department-scoped review and document validation."
     }
   ],
-  "educationShort": "Currently pursuing BCA at St. Xavier's College"
+  "educationShort": "Currently pursuing BCA at St. Xavier's College",
+  "supportingSkills": [
+    "Python",
+    "SQL",
+    "Git",
+    "Node.js",
+    "Express.js",
+    "PostgreSQL",
+    "Role-Based Access Control (RBAC)"
+  ]
 }
